@@ -1,3 +1,5 @@
+export const runtime = 'edge';
+
 import { NextRequest, NextResponse } from 'next/server';
 import { searchNaver } from '@/lib/naverSearch';
 import { SearchType, SortType } from '@/types/search';
